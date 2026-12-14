@@ -15,6 +15,7 @@ import { UsuariosModule } from './usuarios/usuarios.module.js';
 import { Usuario } from './usuarios/usuarios.entity.js';
 import { StorageModule } from './storage/storage.module.js';
 import { UsuarioExistenteGuard } from './common/usuario-existente.guard.js';
+import { HealthModule } from './health/health.module.js';
 
 @Module({
   imports: [
@@ -38,6 +39,7 @@ import { UsuarioExistenteGuard } from './common/usuario-existente.guard.js';
     EspecialidadesModule,
     UsuariosModule,
     StorageModule,
+    HealthModule,
   ],
   providers: [
     {
